@@ -16,6 +16,7 @@ find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
     msg/AutopilotFeedback.msg
     msg/ControlCommand.msg
+    msg/GimbalCommand.msg
     msg/LowLevelFeedback.msg
     msg/Trajectory.msg
     msg/TrajectoryPoint.msg
